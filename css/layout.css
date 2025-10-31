@@ -1,0 +1,11 @@
+.header-inner { display:flex; align-items:center; justify-content:space-between; padding: var(--space-sm) 0; }
+.logo { font-weight:700; font-size: var(--font-size-lg); }
+.site-header { border-bottom: 1px solid var(--color-neutral-300); background: #fafafa; }
+
+.grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: var(--space-md); margin-top: var(--space-lg); }
+.col-8 { grid-column: span 8; }
+.col-4 { grid-column: span 4; }
+
+.card { padding: var(--space-sm); border: 1px solid var(--color-neutral-300); border-radius: 8px; background: var(--color-white); }
+.hero { padding: var(--space-lg) 0; }
+.site-footer { padding: var(--space-sm) 0; border-top: 1px solid var(--color-neutral-300); margin-top: var(--space-lg); text-align:center; }

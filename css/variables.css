@@ -1,0 +1,23 @@
+:root{
+  --color-primary: #1e88e5;
+  --color-primary-700: #1565c0;
+  --color-secondary: #ff7043;
+  --color-accent: #00b894;
+  --color-neutral-900: #0f1720;
+  --color-neutral-700: #4b5563;
+  --color-neutral-300: #e5e7eb;
+  --color-white: #ffffff;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+
+  --space-xxs: 4px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+}

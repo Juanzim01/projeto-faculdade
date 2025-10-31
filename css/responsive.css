@@ -1,0 +1,12 @@
+.col-8, .col-4 { grid-column: span 12; }
+
+@media (min-width: 768px) {
+  .col-8 { grid-column: span 8; }
+  .col-4 { grid-column: span 4; }
+  nav#main-nav { display: block !important; }
+  button#btn-menu { display: none; }
+}
+
+@media (min-width: 1200px) {
+  .container { max-width: 1200px; }
+}
